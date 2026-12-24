@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 - 👯 I’m looking to collaborate on Web Developing project as backend intern.
 - 💬 Ask me about Python,Django, little front side.
 - 📫 How to reach me: parsaasadialamuti7@gmail.com
-- ⚡ Fun fact: I interested at cars specially BMW ...
+
 
 
 Connect with me:
